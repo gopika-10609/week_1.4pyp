@@ -1,0 +1,10 @@
+import math
+
+print("Value of pi:", math.pi)
+
+n = 25
+print("Square root of", n, ":", math.sqrt(n))
+
+angle = 30
+print("Sine of", angle, "degree:",
+      math.sin(math.radians(angle)))
